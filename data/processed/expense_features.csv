@@ -1,0 +1,6 @@
+expense_id,user_id,amount,category,vendor,expense_date,city,payment_mode,user_node_type,user_degree_centrality,user_betweenness,user_community_id,user_user_id,vendor_node_type,vendor_degree_centrality,vendor_betweenness,vendor_community_id,vendor_vendor,expense_node_type,expense_degree_centrality,expense_betweenness,expense_community_id,expense_expense_id
+1,U1,1200.0,Food,VendorA,2025-01-10,Chennai,Card,user,0.2,0.0111111111111111,0,U1,vendor,0.2,0.0111111111111111,0,VendorA,expense,0.2,0.0111111111111111,0,1
+2,U2,4500.0,Travel,VendorB,2025-01-11,Bangalore,UPI,user,0.2,0.0111111111111111,1,U2,vendor,0.2,0.0111111111111111,1,VendorB,expense,0.2,0.0111111111111111,1,2
+3,U1,1300.0,Food,VendorA,2025-01-12,Chennai,Card,user,0.2,0.0111111111111111,0,U1,vendor,0.2,0.0111111111111111,0,VendorA,expense,0.2,0.0111111111111111,0,3
+4,U3,22000.0,Hotel,VendorC,2025-01-12,Mumbai,Card,user,0.1,0.0,2,U3,vendor,0.1,0.0,2,VendorC,expense,0.2,0.0222222222222222,2,4
+5,U2,4800.0,Travel,VendorB,2025-01-13,Bangalore,UPI,user,0.2,0.0111111111111111,1,U2,vendor,0.2,0.0111111111111111,1,VendorB,expense,0.2,0.0111111111111111,1,5

@@ -1,0 +1,12 @@
+node,node_type,degree_centrality,betweenness,community_id
+user:U1,user,0.2,0.011111111111111112,0
+vendor:VendorA,vendor,0.2,0.011111111111111112,0
+expense:1,expense,0.2,0.011111111111111112,0
+user:U2,user,0.2,0.011111111111111112,1
+vendor:VendorB,vendor,0.2,0.011111111111111112,1
+expense:2,expense,0.2,0.011111111111111112,1
+expense:3,expense,0.2,0.011111111111111112,0
+user:U3,user,0.1,0.0,2
+vendor:VendorC,vendor,0.1,0.0,2
+expense:4,expense,0.2,0.022222222222222223,2
+expense:5,expense,0.2,0.011111111111111112,1

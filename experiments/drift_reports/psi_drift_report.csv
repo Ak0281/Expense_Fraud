@@ -1,0 +1,12 @@
+feature,psi,drift_level
+amount,9.903491052528004,significant_drift
+user_degree_centrality,0.0,no_drift
+user_betweenness,0.0,no_drift
+user_community_id,0.0,no_drift
+vendor_degree_centrality,0.0,no_drift
+vendor_betweenness,0.0,no_drift
+vendor_community_id,0.0,no_drift
+expense_degree_centrality,0.0,no_drift
+expense_betweenness,0.0,no_drift
+expense_community_id,0.0,no_drift
+expense_expense_id,0.0,no_drift

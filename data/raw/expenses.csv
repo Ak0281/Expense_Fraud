@@ -1,0 +1,6 @@
+expense_id,user_id,amount,category,vendor,expense_date,city,payment_mode
+1,U1,1200,Food,VendorA,2025-01-10,Chennai,Card
+2,U2,4500,Travel,VendorB,2025-01-11,Bangalore,UPI
+3,U1,1300,Food,VendorA,2025-01-12,Chennai,Card
+4,U3,22000,Hotel,VendorC,2025-01-12,Mumbai,Card
+5,U2,4800,Travel,VendorB,2025-01-13,Bangalore,UPI

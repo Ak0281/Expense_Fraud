@@ -1,0 +1,11 @@
+src,dst,edge_type
+user:U1,expense:1,made
+user:U1,expense:3,made
+vendor:VendorA,expense:1,paid_to
+vendor:VendorA,expense:3,paid_to
+user:U2,expense:2,made
+user:U2,expense:5,made
+vendor:VendorB,expense:2,paid_to
+vendor:VendorB,expense:5,paid_to
+user:U3,expense:4,made
+vendor:VendorC,expense:4,paid_to
